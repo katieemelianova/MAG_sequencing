@@ -1,0 +1,1 @@
+ls -d *_metaspades | while read i; do grep "Thiodiazo" $i/das_tool_gtdbtk/gtdbtk.bac120.summary.tsv | cut -d":" -f 2 | while read b; do bin=`echo $b | cut -f 1 -d " "`; grep $bin $i//das_tool_checkm_crossmap/quality_report.tsv; done; done | sort -n -k2 -r | awk '$3 < 5 && $2 > 80'

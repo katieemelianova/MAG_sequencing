@@ -1,0 +1,225 @@
+
+phyloFlash v3.4.2 - high throughput phylogenetic screening using SSU rRNA gene(s) abundance(s)
+
+Command:	phyloFlash.pl -CPUs 28 -lib JMF-2508-06-0014-23TG72LT3g-02_pf -read1 JMF-2508-06-0014-23TG72LT3g-02.cleaned.interleave.fastq.gz -interleaved
+Library name:	JMF-2508-06-0014-23TG72LT3g-02_pf
+---
+Forward read file	JMF-2508-06-0014-23TG72LT3g-02.cleaned.interleave.fastq.gz
+Reverse reads provided interleaved in file	JMF-2508-06-0014-23TG72LT3g-02.cleaned.interleave.fastq.gz
+---
+Current working directory	/lisc/data/scratch/dome/petersen/kemelianova/MAG_sequencing
+---
+Minimum mapping identity:	70%
+
+---
+Input PE-reads:	86608448
+Mapped SSU reads:	940674
+Mapping ratio:	1.086%
+Detected median insert size:	181
+Used insert size:	SE mode!
+Insert size standard deviation:	77
+Ratio of assembled SSU reads:	0.0115986666959867
+
+---
+Runtime:	47.35 minutes
+CPUs used:	28
+---
+Read mapping based higher taxa (NTUs) detection
+
+NTUs observed once:	21
+NTUs observed twice:	17
+NTUs observed three or more times:	81
+NTU Chao1 richness estimate:	93.971
+
+List of NTUs in order of abundance (min. 3 reads mapped):
+NTU	reads
+Eukaryota;Archaeplastida;Chloroplastida;Charophyta	407738
+Bacteria;Bacillati;Cyanobacteriota;Cyanophyceae	216851
+Bacteria;Pseudomonadati;Pseudomonadota;Alphaproteobacteria	209684
+Bacteria;(Bacteria);(Bacteria);(Bacteria)	39686
+Eukaryota;Amorphea;Obazoa;Opisthokonta	8683
+Bacteria;Pseudomonadati;Pseudomonadota;Gammaproteobacteria	938
+Eukaryota;(Eukaryota);(Eukaryota);(Eukaryota)	635
+Bacteria;Pseudomonadati;Pseudomonadota;Epsilonproteobacteria	430
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfobacteria	257
+Bacteria;Pseudomonadati;Thermodesulfobacteriota--other;Desulfobulbia	186
+Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta	168
+Bacteria;Pseudomonadati--other;Spirochaetota;Spirochaetia	107
+Bacteria;Pseudomonadati--other;Bacteroidota;Sphingobacteriia	106
+Eukaryota;Archaeplastida;Chloroplastida;(Chloroplastida)	69
+Bacteria;Pseudomonadati--other;Bacteroidota;Cytophagia	65
+Bacteria;Bacillati;Bacillota;Bacilli	56
+Bacteria;Pseudomonadati;Myxococcota;Polyangiia	56
+Bacteria;Pseudomonadati--other;Planctomycetota;Planctomycetia	47
+Bacteria;Bacillati;Clostridiota;Clostridia	40
+Bacteria;Pseudomonadati;(Pseudomonadati);(Pseudomonadati)	37
+Bacteria;Pseudomonadati--other;Fibrobacterota;Chitinivibrionia	34
+Eukaryota;Amorphea;(Amorphea);(Amorphea)	32
+Bacteria;Bacillati;Chloroflexota--other;Anaerolineae	31
+Bacteria;Bacillati;Minisyncoccota;Minisyncoccia	27
+Bacteria;Pseudomonadati--other;Bacteroidota;Flavobacteriia	25
+Bacteria;Pseudomonadati--other;Bacteroidota;Bacteroidia	24
+Bacteria;Pseudomonadati;Desulfovibrionota;Desulfovibrionia	22
+Bacteria;Bacillati;Actinomycetota;Actinomycetes	21
+Bacteria;Bacillati;Actinomycetota;Acidimicrobiia	20
+Eukaryota;Archaeplastida;(Archaeplastida);(Archaeplastida)	20
+Bacteria;Pseudomonadati--other;Bacteroidota;(Bacteroidota)	19
+Eukaryota;Archaeplastida;Rhodophyceae;Bangiales	19
+Bacteria;Bacillati;Chloroflexota--other;Ardenticatenia	19
+Bacteria;Pseudomonadati--other;Chlorobiota;Ignavibacteria	18
+Bacteria;Pseudomonadati;Pseudomonadota;(Pseudomonadota)	17
+Bacteria;Pseudomonadati--other;Planctomycetota;OM190	16
+Bacteria;Pseudomonadati--other;Verrucomicrobiota;Opitutia	14
+Bacteria;Pseudomonadati;Incertae Sedis;Incertae Sedis	13
+Bacteria;Pseudomonadati--other;Planctomycetota;Phycisphaerae	13
+Eukaryota;Amorphea;Amoebozoa;Discosea	12
+Bacteria;Pseudomonadati--other;Verrucomicrobiota;Verrucomicrobiia	10
+Bacteria;Pseudomonadati--other;Candidatus Moduliflexota;Candidatus Moduliflexia	10
+Bacteria;Pseudomonadati--other;Bacteroidota;Saprospiria	10
+Eukaryota;SAR;Stramenopiles;Peronosporomycetes	10
+Bacteria;Pseudomonadati;NB1-j;Incertae Sedis	10
+Archaea;Nanobdellati;Nanobdellota;Nanoarchaeia--other	10
+Bacteria;Pseudomonadati--other;Acidobacteriota;Thermoanaerobaculia	9
+Bacteria;Bacillati;Minisyncoccota;Candidatus Peribacteria	9
+Bacteria;Pseudomonadati--other;Gemmatimonadota;Gemmatimonadia	8
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfuromonadia	8
+Bacteria;Pseudomonadati--other;Candidatus Omnitrophota;Candidatus Omnitrophia	7
+Bacteria;Pseudomonadati--other;Candidatus Latescibacterota;Candidatus Latescibacteria	7
+Bacteria;Pseudomonadati--other;Acidobacteriota;Candidatus Aminicenantia	7
+Bacteria;Pseudomonadati--other;Planctomycetota;vadinHA49	6
+Bacteria;Pseudomonadati;Desulfobacterota;Bradymonadia	6
+Bacteria;Pseudomonadati--other;Fidelibacterota;Fidelibacteria	5
+Bacteria;Pseudomonadati--other;Acidobacteriota;Candidatus Polarisedimenticolia	5
+Bacteria;Pseudomonadati--other;LCP-89;Candidatus Tariuqbacteria	5
+Bacteria;Pseudomonadati;Thermodesulfobacteriota--other;(Thermodesulfobacteriota--other)	5
+Bacteria;Pseudomonadati--other;Chlamydiota;Chlamydiia	5
+Bacteria;Pseudomonadati--other;Candidatus Zhuqueibacterota;Candidatus Zhuqueibacteria	5
+Bacteria;Pseudomonadati--other;Lentisphaerota;Lentisphaeria	5
+Eukaryota;SAR;Rhizaria;Cercozoa	5
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfarculia	5
+Archaea;Nanobdellati;Nanobdellota;Nanobdellia--other	5
+Bacteria;Pseudomonadati--other;Candidatus Cloacimonadota;Candidatus Cloacimonadia	4
+Bacteria;Bacillati;(Bacillati);(Bacillati)	4
+Bacteria;Bacillati;Actinomycetota;Thermoleophilia	4
+Bacteria;Bacillati;Chloroflexota--other;Ktedonobacteria	4
+Eukaryota;Discoba;Discicristata;Euglenozoa	3
+Bacteria;Pseudomonadati--other;Bacteroidota;Bacteroidia--other	3
+Bacteria;Pseudomonadati;Bdellovibrionota--other;Oligoflexia	3
+Bacteria;Pseudomonadati--other;Kiritimatiellota;Kiritimatiellia--other	3
+Bacteria;Bacillati;Chloroflexota--other;Caldilineae	3
+Bacteria;Pseudomonadati--other;Fibrobacterota;Fibrobacteria	3
+Bacteria;Pseudomonadati--other;Planctomycetota;(Planctomycetota)	3
+Bacteria;Pseudomonadati--other;Rhodothermota;Rhodothermia	3
+Bacteria;Pseudomonadati--other;Fidelibacterota;Incertae Sedis	3
+Archaea;Promethearchaeati;Promethearchaeota;Candidatus Lokiarchaeia	3
+Bacteria;Bacillati;Minisyncoccota;Candidatus Saccharimonadia	3
+Bacteria;Pseudomonadati--other;Nitrospirota;Nitrospiria	3
+---
+SSU assembly based taxa:
+OTU	read_cov	coverage	dbHit	taxonomy	%id	alnlen	evalue
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_29	68	1.802241	FJ615411.1.1398	Bacteria;Pseudomonadati;Pseudomonadota;Epsilonproteobacteria;Campylobacterales;Sulfurovaceae;Sulfurovum;uncultured bacterium	99.6	1399	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_23	244	6.390244	FJ712606.1.1476	Bacteria;Pseudomonadati;Pseudomonadota;Epsilonproteobacteria;Campylobacterales;Helicobacteraceae;Sulfurimonas;uncultured bacterium	98.0	1478	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_8	1099	37.312540	JAZFNT010002205.47797.49219	Bacteria;Pseudomonadati;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis;Alloteropsis semialata	100.0	964	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_21	1335	74.893465	JBINZN010000019.94894.96888	Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Vertebrata;Gnathostomata;Euteleostomi;Tetrapoda;Mammalia;Mus musculus	93.2	1995	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_17	220	3.712301	OBEP010813047.1.1501	Bacteria;Pseudomonadati;Pseudomonadota;Gammaproteobacteria;Chromatiales--other;Sedimenticolaceae;Sedimenticola;metagenome	99.6	1501	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_22	85	2.193997	OBEP010104744.1.1500	Bacteria;Pseudomonadati;Pseudomonadota;Gammaproteobacteria;Thiomicrospirales;Cycloclasticaceae;endosymbionts--other;metagenome	98.7	1500	-1
+JMF-2508-06-0014-23TG72LT3g-02_pf.PFspades_1	13300	252.889812	EF115542.96034.97525	Bacteria;Bacillati;Cyanobacteriota;Cyanophyceae;Chloroplast;Incertae Sedis;Incertae Sedis;Sorghum bicolor (sorghum)	100.0	1470	-1
+---
+Taxonomic affiliation of unassembled reads (min. 3 reads mapped):
+Eukaryota;Archaeplastida;Chloroplastida;Charophyta	599206
+Bacteria;Bacillati;Cyanobacteriota;Cyanophyceae	316697
+Bacteria;Pseudomonadati;Pseudomonadota;Alphaproteobacteria	291386
+Bacteria;(Bacteria);(Bacteria);(Bacteria)	69672
+Eukaryota;Amorphea;Obazoa;Opisthokonta	14939
+Bacteria;Pseudomonadati;Pseudomonadota;Gammaproteobacteria	1527
+Eukaryota;(Eukaryota);(Eukaryota);(Eukaryota)	1229
+Bacteria;Pseudomonadati;Pseudomonadota;Epsilonproteobacteria	651
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfobacteria	472
+Bacteria;Pseudomonadati;Thermodesulfobacteriota--other;Desulfobulbia	346
+Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta	330
+Bacteria;Pseudomonadati--other;Bacteroidota;Sphingobacteriia	195
+Bacteria;Pseudomonadati--other;Spirochaetota;Spirochaetia	192
+Eukaryota;Archaeplastida;Chloroplastida;(Chloroplastida)	131
+Bacteria;Pseudomonadati--other;Bacteroidota;Cytophagia	122
+Bacteria;Pseudomonadati;Myxococcota;Polyangiia	106
+Bacteria;Bacillati;Bacillota;Bacilli	98
+Bacteria;Pseudomonadati--other;Planctomycetota;Planctomycetia	88
+Bacteria;Bacillati;Clostridiota;Clostridia	71
+Eukaryota;Amorphea;(Amorphea);(Amorphea)	62
+Bacteria;Pseudomonadati--other;Fibrobacterota;Chitinivibrionia	61
+Bacteria;Pseudomonadati;(Pseudomonadati);(Pseudomonadati)	60
+Bacteria;Bacillati;Chloroflexota--other;Anaerolineae	57
+Bacteria;Bacillati;Minisyncoccota;Minisyncoccia	49
+Bacteria;Pseudomonadati--other;Bacteroidota;Flavobacteriia	48
+Bacteria;Pseudomonadati--other;Bacteroidota;Bacteroidia	43
+Bacteria;Bacillati;Actinomycetota;Actinomycetes	39
+Eukaryota;Archaeplastida;(Archaeplastida);(Archaeplastida)	39
+Bacteria;Pseudomonadati;Desulfovibrionota;Desulfovibrionia	38
+Bacteria;Bacillati;Actinomycetota;Acidimicrobiia	35
+Bacteria;Pseudomonadati--other;Bacteroidota;(Bacteroidota)	35
+Bacteria;Pseudomonadati--other;Chlorobiota;Ignavibacteria	35
+Bacteria;Bacillati;Chloroflexota--other;Ardenticatenia	35
+Eukaryota;Archaeplastida;Rhodophyceae;Bangiales	31
+Bacteria;Pseudomonadati--other;Planctomycetota;OM190	31
+Bacteria;Pseudomonadati;Pseudomonadota;(Pseudomonadota)	29
+Bacteria;Pseudomonadati--other;Verrucomicrobiota;Opitutia	25
+Eukaryota;Amorphea;Amoebozoa;Discosea	24
+Bacteria;Pseudomonadati--other;Planctomycetota;Phycisphaerae	23
+Bacteria;Pseudomonadati;Incertae Sedis;Incertae Sedis	21
+Bacteria;Pseudomonadati;NB1-j;Incertae Sedis	20
+Bacteria;Pseudomonadati--other;Verrucomicrobiota;Verrucomicrobiia	19
+Bacteria;Pseudomonadati--other;Bacteroidota;Saprospiria	19
+Eukaryota;SAR;Stramenopiles;Peronosporomycetes	19
+Bacteria;Pseudomonadati--other;Candidatus Moduliflexota;Candidatus Moduliflexia	18
+Archaea;Nanobdellati;Nanobdellota;Nanoarchaeia--other	18
+Bacteria;Pseudomonadati--other;Acidobacteriota;Thermoanaerobaculia	17
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfuromonadia	16
+Bacteria;Bacillati;Minisyncoccota;Candidatus Peribacteria	15
+Bacteria;Pseudomonadati--other;Acidobacteriota;Candidatus Aminicenantia	14
+Bacteria;Pseudomonadati--other;Gemmatimonadota;Gemmatimonadia	14
+Bacteria;Pseudomonadati--other;Candidatus Latescibacterota;Candidatus Latescibacteria	13
+Bacteria;Pseudomonadati--other;Candidatus Omnitrophota;Candidatus Omnitrophia	12
+Bacteria;Pseudomonadati--other;Planctomycetota;vadinHA49	11
+Bacteria;Pseudomonadati--other;Fidelibacterota;Fidelibacteria	10
+Bacteria;Pseudomonadati--other;Acidobacteriota;Candidatus Polarisedimenticolia	10
+Bacteria;Pseudomonadati;Thermodesulfobacteriota--other;(Thermodesulfobacteriota--other)	10
+Bacteria;Pseudomonadati--other;Candidatus Zhuqueibacterota;Candidatus Zhuqueibacteria	10
+Bacteria;Pseudomonadati--other;Lentisphaerota;Lentisphaeria	10
+Bacteria;Pseudomonadati--other;Chlamydiota;Chlamydiia	9
+Bacteria;Pseudomonadati;Desulfobacterota;Bradymonadia	9
+Archaea;Nanobdellati;Nanobdellota;Nanobdellia--other	9
+Bacteria;Pseudomonadati;Desulfobacterota;Desulfarculia	8
+Bacteria;Bacillati;(Bacillati);(Bacillati)	7
+Bacteria;Bacillati;Actinomycetota;Thermoleophilia	7
+Eukaryota;SAR;Rhizaria;Cercozoa	7
+Bacteria;Bacillati;Chloroflexota--other;Ktedonobacteria	7
+Eukaryota;Discoba;Discicristata;Euglenozoa	6
+Bacteria;Pseudomonadati--other;Bacteroidota;Bacteroidia--other	6
+Bacteria;Pseudomonadati;Bdellovibrionota--other;Oligoflexia	6
+Bacteria;Pseudomonadati--other;Kiritimatiellota;Kiritimatiellia--other	6
+Bacteria;Pseudomonadati--other;Candidatus Cloacimonadota;Candidatus Cloacimonadia	6
+Bacteria;Pseudomonadati--other;LCP-89;Candidatus Tariuqbacteria	6
+Bacteria;Pseudomonadati--other;Fibrobacterota;Fibrobacteria	6
+Archaea;Promethearchaeati;Promethearchaeota;Candidatus Lokiarchaeia	6
+Bacteria;Bacillati;Minisyncoccota;Candidatus Saccharimonadia	6
+Bacteria;Pseudomonadati--other;Nitrospirota;Nitrospiria	6
+Bacteria;Pseudomonadati--other;Planctomycetota;(Planctomycetota)	5
+Bacteria;Pseudomonadati--other;Rhodothermota;Rhodothermia	5
+Bacteria;Bacillati;Minisyncoccota;Candidatus Patescibacteriia	4
+Bacteria;Bacillati;Actinomycetota;Nitriliruptoria	4
+Bacteria;Bacillati;Thermomicrobiota;Thermomicrobia	4
+Bacteria;Bacillati;Chloroflexota--other;Caldilineae	4
+Bacteria;Pseudomonadati;Bdellovibrionota;Bdellovibrionia	4
+Bacteria;Pseudomonadati--other;Candidatus Babelota;Candidatus Babeliae	4
+Bacteria;Pseudomonadati;Desulfobacterota;(Desulfobacterota)	4
+Bacteria;Pseudomonadati--other;Planctomycetota;Candidatus Uabimicrobiia	4
+Bacteria;Bacillati;Minisyncoccota;Incertae Sedis	4
+Eukaryota;SAR;Stramenopiles;Incertae Sedis	4
+Bacteria;Pseudomonadati--other;Lentisphaerota;Oligosphaeria	4
+Bacteria;Pseudomonadati;Myxococcota;(Myxococcota)	4
+Bacteria;Pseudomonadati--other;Lentisphaerota;(Lentisphaerota)	4
+Archaea;Thermoproteati;Thermoproteota;Nitrososphaeria	3
+Bacteria;Pseudomonadati--other;(Pseudomonadati--other);(Pseudomonadati--other)	3
+Bacteria;Pseudomonadati--other;Fidelibacterota;Incertae Sedis	3
+Bacteria;Pseudomonadati--other;Acidobacteriota;Incertae Sedis	3
+Bacteria;Pseudomonadati--other;Planctomycetota;Pla3 lineage	3

@@ -1,0 +1,1 @@
+ls -d *_metaspades | while read i; do grep "Thiodia" $i/binette/final_bins_classify/gtdbtk.bac120.summary.tsv | while read b; do bin=`echo $b | cut -f 1 -d" "`; grep $bin $i/binette/final_bins_quality_reports.tsv; done; done | sort -n -k5 -r | awk '$6 < 5 && $5 > 80'
