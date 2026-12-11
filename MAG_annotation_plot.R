@@ -136,10 +136,10 @@ mag_plot <- mag_info %>%
         panel.grid.major = element_line(colour = "grey70", linewidth = 0.1),
         axis.ticks = element_blank(),
         axis.title = element_blank(),
-        strip.text.x = element_text(size=25, face="bold.italic"),
+        strip.text.x = element_text(size=21, face="bold.italic"),
         strip.background = element_blank(),
-        legend.text=element_text(size=30),
-        axis.text = element_text(size=30),
+        legend.text=element_text(size=25),
+        axis.text = element_text(size=25),
         axis.text.x = element_blank(),
         legend.title = element_blank()) +
   scale_colour_manual(values=pal15)
@@ -184,8 +184,9 @@ mag_info_grob <- mag_info %>%
   count(Species) %>% 
   rename("MAGs Recovered" = "n") %>%
   flextable() %>% 
-  fontsize(size = 3000) %>%
-  fontsize(size = 3000, part = "header") %>% 
+  align(align = "center", part = "all") %>%
+  fontsize(size = 70000, part = "body") %>%
+  fontsize(size = 80000, part = "header") %>% 
   italic(j = "Species", italic = TRUE, part = "body") %>%
   bold(bold = TRUE, part = "header") %>%
   gen_grob()
@@ -194,8 +195,8 @@ mag_info_grob <- mag_info %>%
 right <- wrap_elements(mag_info_grob) / wrap_elements(map_pic) + 
   plot_layout(heights = c(1, 2))
 
-png("testing.png", width=2000, height=1000)
-(mag_plot | plot_spacer() | right | plot_spacer()) + plot_layout(widths = c(1, 0.3, 1.5, 0.05))
+png("testing.png", width=1800, height=1000)
+(mag_plot | plot_spacer() | right | plot_spacer()) + plot_layout(widths = c(1, 0.1, 1.7, 0.01)) + plot_annotation(tag_levels = "A") & theme(plot.tag = element_text(size = 38, face = "bold"))
 dev.off()
 
 
